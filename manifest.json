@@ -1,0 +1,1 @@
+{ "name": "Pellicule", "short_name": "Pellicule", "lang": "fr", "start_url": ".", "display": "standalone", "orientation": "portrait", "background_color": "#1D4B39", "theme_color": "#262421", "icons": [{ "src": "icone.png", "sizes": "1024x1024", "type": "image/png", "purpose": "any" }] }
